@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=4810000,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>notify_librarian</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Library Book Request Record","reference":"x_1877577_librar_0_library_book_request","reference_display":"Library Book Request","type":"reference","base_type":"reference","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":["record"]},"attributes":{}},{"name":"Created_1.current.request_number","label":"Trigger - Record Created➛Library Book Request Record➛Request Number","reference":"","reference_display":"Request Number","type":"string","base_type":"string","parent_table_name":"x_1877577_librar_0_library_book_request","column_name":"request_number","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":[null]}},{"name":"Created_1.current.student_name","label":"Trigger - Record Created➛Library Book Request Record➛Student Name","reference":"","reference_display":"Student Name","type":"string","base_type":"string","parent_table_name":"x_1877577_librar_0_library_book_request","column_name":"student_name","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":[null]}},{"name":"Created_1.current.book_name","label":"Trigger - Record Created➛Library Book Request Record➛Book Name","reference":"","reference_display":"Book Name","type":"string","base_type":"string","parent_table_name":"x_1877577_librar_0_library_book_request","column_name":"book_name","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":[null]}},{"name":"Created_1.current.issue_date","label":"Trigger - Record Created➛Library Book Request Record➛Issue Date","reference":"","reference_display":"Issue Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1877577_librar_0_library_book_request","column_name":"issue_date","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":[null]}}]</label_cache>
+        <master_snapshot>8556aa29836d4354a340f929feaad3b2</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Notify Librarian</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>ef77b62d83ed4354a340f929feaad35b</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:38:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bc2562a5836d4354a340f929feaad397</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>Notify Librarian</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Library Book Request" source="x_1877577_librar_0">ac12e2ed832d4354a340f929feaad31a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name>sys_hub_flow_bc2562a5836d4354a340f929feaad397</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:07</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>3f77b62d83ed4354a340f929feaad3e9</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=bc2562a5836d4354a340f929feaad397"/>
+    <sys_variable_value action="delete_multiple" query="document_key=bc2562a5836d4354a340f929feaad397"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1877577_librar_0_library_book_request">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ef77b62d83ed4354a340f929feaad35b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:04</sys_updated_on>
+        <table>x_1877577_librar_0_library_book_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>bc2562a5836d4354a340f929feaad397</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:04</sys_created_on>
+        <sys_id>2777b62d83ed4354a340f929feaad35d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:04</sys_updated_on>
+        <trigger display_value="">ef77b62d83ed4354a340f929feaad35b</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=bc2562a5836d4354a340f929feaad397^sys_idNOT IN2777b62d83ed4354a340f929feaad35d"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=bc2562a5836d4354a340f929feaad397"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=bc2562a5836d4354a340f929feaad397^sys_idNOT IN782562a5836d4354a340f929feaad39c"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>bc2562a5836d4354a340f929feaad397</id>
+        <name>Notify Librarian</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:38:51</sys_created_on>
+        <sys_id>782562a5836d4354a340f929feaad39c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:38:51</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=782562a5836d4354a340f929feaad39c"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=bc2562a5836d4354a340f929feaad397^sys_idNOT IN0145e6a5836d4354a340f929feaad3b8,b045e6a5836d4354a340f929feaad399"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Notify Librarian">bc2562a5836d4354a340f929feaad397</model>
+        <model_id>bc2562a5836d4354a340f929feaad397</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_bc2562a5836d4354a340f929feaad397</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:39:25</sys_created_on>
+        <sys_id>0145e6a5836d4354a340f929feaad3b8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:44:03</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0145e6a5836d4354a340f929feaad3b8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Notify Librarian">bc2562a5836d4354a340f929feaad397</model>
+        <model_id>bc2562a5836d4354a340f929feaad397</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_bc2562a5836d4354a340f929feaad397</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:39:25</sys_created_on>
+        <sys_id>b045e6a5836d4354a340f929feaad399</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:44:03</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b045e6a5836d4354a340f929feaad399"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=bc2562a5836d4354a340f929feaad397"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bc2562a5836d4354a340f929feaad397"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=bc2562a5836d4354a340f929feaad397^sys_idNOT IN2c4566a5836d4354a340f929feaad3c2"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Notify Librarian">bc2562a5836d4354a340f929feaad397</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:39:24</sys_created_on>
+        <sys_id>2c4566a5836d4354a340f929feaad3c2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:46:34</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227bOBD9FUFPW8AL6GJHdt7aJMUGyDZYx919CFKBkkibKE26EqXEW+Tfd6ibZV0cO1a6zksQkRTn8OjMmaHvf+oMeZjp5/oMeQzrA51yiUOO2Gy9wjAs1bDL0VLNLREPkBThWj+XYYwHOgnFcoaXK4YkLCaIRTAowgCH+rk50BPEYny3jq4D2AneT7fJ99TzaXh+cs2x44wcx2XUC1HoGvk/a9cT4rsb4h8xjiS8EdAIYq3/zl+8yVZpn2CVNi1X+QvKghBz/fz+YaCvUAhhpYL0szZFFS6f+GhiYcO3TduyDMMaD03vzPZMK7ARNgzYsM5R7RyyhaoNCfhJYh7goOSnwWKIUXDL2bpcsYCPkDG2RE8R/Rd2HxtqHcGA3cfZXPno5rRkw/5CUB/friQVPBvJcGaTgsVL/iXDrwjFBMVMFoTCSBzBfnilICsQOSJytxCP0yLgZ8rT0+WTTPiIlU9IypB6scSRIpxQBtS7GTeRiMMU/fTq4nZ66f7zcXbxx9XUnV7dzabXF7OrS/05PZf7I1Y7ZghzLG52nOdSBZ8pZuoDRuvIhS850CM/pCv50Zc0KdT4PNgo/ELwgKasNFTuF1PRtsqL0++SuWF0Ct2vRCzE/u3qr6aQs8HDdHt2hlCAUYduPVLRbfXkLdBkCwnV0+1ScD6yj4SHhvE/iTg3q9dqeCkCzC432+kwOZ+DqilfxVKx9Yi4jFwpXBQEboVHtRQwvSTq7GzPLyo4jDm84Jbfo6njlLaSvxsKfnh+D1lYcJNuCfPkJt9yGnNNwIeDP5ofh0CN1ApfI9dLNM8ZJXeYYV9WREC+RtWnP2kUUT6voC6Dphw0YpbhQExacaQsdnRk8Ic+k7hJelIjs5bMB2eyaRLiYWIZjspj07A9YhqOMUIksA3DtyqZ3ATTiVLWJPEmGX1YPkepGNke0qtTnIM3qtmwl4ySbQ0WJCiJ5LZx0Q80sydoloJWsz/7IP8rZZkNX26rc9fReq79KEgQvBHsa4N7OiBh4hGs9xXu5yH/+zwUMQ/qdqT21CjXNiu033L+PvTohESEeDeA7RWn5IEb2gvhIr7uwf1sYnoTPMQGmJ4NfueNJhPPRxYhzpmDLbPmfhsYrdjeheu9oLakTa5dDtgqnKRNbwd43xEAGz54MMDjHTAXZqv/ZXPvw+keF5i7ADWE+3B6s60Z3pzRABdz/WZ7I3Syye9jM56MJ/7IdBzfgVsLZDwZYg+ZQ2uEJs6ZPR7VMr4BZRdM2cLML7nLqFuoAtLhBl+zqdO6nL+lbCMspSpHh1dpDn1s+g7KglQqpfosWmoqItS+CP779WaddoehAKYX2r7K9T4o1IfV3haGJ+Si0S9A6E8wvhVa9ZkdrJzclaomkmT7rEdfqfBwPJoQu91iyKTNYjZgumGefHuxZ4YknbnW1mfsK/ikNW86G4NXSLgmk2rHsKOl6YsUs3dSrLcjxT66jSpysfMe+Rqw76iEpX3FMXVMxcSuIFXzvhQaTGgQRKNEy39JxIHmrTW5wEApg34ZAmoq+rGuXa0iTSilgn8tkKwDb1QzGNbyBur0ClVNCv3egHHgoNHI7uiHJ/UbcBugF/CefNk6OCuStiTbWbsO27e+Z2v1qkh2WxF71qVeT91enI47dWt5eunUxxeeXff3FhQnWlIe/gPVDuAcXh8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=bc2562a5836d4354a340f929feaad397^sys_idNOT INf2556aa5836d4354a340f929feaad384"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notify Librarian">bc2562a5836d4354a340f929feaad397</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:39:49</sys_created_on>
+        <sys_id>f2556aa5836d4354a340f929feaad384</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:56</sys_updated_on>
+        <ui_id>1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f2556aa5836d4354a340f929feaad384"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=bc2562a5836d4354a340f929feaad397"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=bc2562a5836d4354a340f929feaad397"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=bc2562a5836d4354a340f929feaad397^sys_idNOT IN0277362d83ed4354a340f929feaad321,0e77362d83ed4354a340f929feaad31f,4277362d83ed4354a340f929feaad320,4677362d83ed4354a340f929feaad321,4e77362d83ed4354a340f929feaad31e,8677362d83ed4354a340f929feaad320,8a77362d83ed4354a340f929feaad321,ca77362d83ed4354a340f929feaad320,ce77362d83ed4354a340f929feaad321"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.request_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>0277362d83ed4354a340f929feaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>e7c516de-c4ec-4cec-b04e-8739b1c0f521</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.book_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>0e77362d83ed4354a340f929feaad31f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>21f12148-54b4-4a1a-b27c-7da21c9f4198</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.request_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>4277362d83ed4354a340f929feaad320</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>8e110915-a6a8-42bb-be7f-a704ed60dc53</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.issue_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>4677362d83ed4354a340f929feaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>ff8af778-555b-49d2-987f-9bacce67da3e</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.request_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>4e77362d83ed4354a340f929feaad31e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>53f2f31f-bbf8-427a-bec0-3e631e6d7024</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.book_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>8677362d83ed4354a340f929feaad320</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d93b5de5-31f7-482f-9d30-d7ca33c13e87</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.student_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>8a77362d83ed4354a340f929feaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9825d9bd-abb2-48a6-9cf7-eba32f74a3d8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.student_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>ca77362d83ed4354a340f929feaad320</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d807ad11-9d2e-4e14-ad2b-2869a5b017a8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>bc2562a5836d4354a340f929feaad397</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.issue_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:58:57</sys_created_on>
+        <sys_id>ce77362d83ed4354a340f929feaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:58:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>93a67ef9-803c-45fa-ba93-48a98d58bfdb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=bc2562a5836d4354a340f929feaad397"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bc2562a5836d4354a340f929feaad397</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:39:25</sys_created_on>
+        <sys_id>4545e6a5836d4354a340f929feaad3cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Library Book Request" source="x_1877577_librar_0">ac12e2ed832d4354a340f929feaad31a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:39:25</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bc2562a5836d4354a340f929feaad397</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:39:25</sys_created_on>
+        <sys_id>4945e6a5836d4354a340f929feaad3b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Library Book Request" source="x_1877577_librar_0">ac12e2ed832d4354a340f929feaad31a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:39:25</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_bc2562a5836d4354a340f929feaad397"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_bc2562a5836d4354a340f929feaad397"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>notify_librarian</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Library Book Request Record","reference":"x_1877577_librar_0_library_book_request","reference_display":"Library Book Request","type":"reference","base_type":"reference","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":["record"]},"attributes":{}},{"name":"Created_1.current.request_number","label":"Trigger - Record Created➛Library Book Request Record➛Request Number","reference":"","reference_display":"Request Number","type":"string","base_type":"string","parent_table_name":"x_1877577_librar_0_library_book_request","column_name":"request_number","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":[null]}},{"name":"Created_1.current.student_name","label":"Trigger - Record Created➛Library Book Request Record➛Student Name","reference":"","reference_display":"Student Name","type":"string","base_type":"string","parent_table_name":"x_1877577_librar_0_library_book_request","column_name":"student_name","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":[null]}},{"name":"Created_1.current.book_name","label":"Trigger - Record Created➛Library Book Request Record➛Book Name","reference":"","reference_display":"Book Name","type":"string","base_type":"string","parent_table_name":"x_1877577_librar_0_library_book_request","column_name":"book_name","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":[null]}},{"name":"Created_1.current.issue_date","label":"Trigger - Record Created➛Library Book Request Record➛Issue Date","reference":"","reference_display":"Issue Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1877577_librar_0_library_book_request","column_name":"issue_date","usedInstances":{"1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb":[null]}}]</label_cache>
+        <master>true</master>
+        <name>Notify Librarian</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Notify Librarian">bc2562a5836d4354a340f929feaad397</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8556aa29836d4354a340f929feaad3b2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=8556aa29836d4354a340f929feaad3b2"/>
+    <sys_variable_value action="delete_multiple" query="document_key=8556aa29836d4354a340f929feaad3b2"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=8556aa29836d4354a340f929feaad3b2"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=8556aa29836d4354a340f929feaad3b2^sys_idNOT IN8556aa29836d4354a340f929feaad3b4"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>8556aa29836d4354a340f929feaad3b2</id>
+        <name>Notify Librarian</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:04</sys_created_on>
+        <sys_id>8556aa29836d4354a340f929feaad3b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:44:04</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=8556aa29836d4354a340f929feaad3b4"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=8556aa29836d4354a340f929feaad3b2^sys_idNOT IN5956aa29836d4354a340f929feaad3df,8556aa29836d4354a340f929feaad3b6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Notify Librarian">8556aa29836d4354a340f929feaad3b2</model>
+        <model_id>8556aa29836d4354a340f929feaad3b2</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_8556aa29836d4354a340f929feaad3b2</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:05</sys_created_on>
+        <sys_id>5956aa29836d4354a340f929feaad3df</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5956aa29836d4354a340f929feaad3df"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Notify Librarian">8556aa29836d4354a340f929feaad3b2</model>
+        <model_id>8556aa29836d4354a340f929feaad3b2</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_8556aa29836d4354a340f929feaad3b2</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:04</sys_created_on>
+        <sys_id>8556aa29836d4354a340f929feaad3b6</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8556aa29836d4354a340f929feaad3b6"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=8556aa29836d4354a340f929feaad3b2"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8556aa29836d4354a340f929feaad3b2"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=8556aa29836d4354a340f929feaad3b2^sys_idNOT IN1d56ea29836d4354a340f929feaad301"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Notify Librarian">8556aa29836d4354a340f929feaad3b2</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:05</sys_created_on>
+        <sys_id>1d56ea29836d4354a340f929feaad301</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:46:35</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227bOBD9FUFPW8AL6GJHdt7aJMUGyDZYx919CFKBkkibKE26EqXEW+Tfd6ibZV0cO1a6zksQkRTn8OjMmaHvf+oMeZjp5/oMeQzrA51yiUOO2Gy9wjAs1bDL0VLNLREPkBThWj+XYYwHOgnFcoaXK4YkLCaIRTAowgCH+rk50BPEYny3jq4D2AneT7fJ99TzaXh+cs2x44wcx2XUC1HoGvk/a9cT4rsb4h8xjiS8EdAIYq3/zl+8yVZpn2CVNi1X+QvKghBz/fz+YaCvUAhhpYL0szZFFS6f+GhiYcO3TduyDMMaD03vzPZMK7ARNgzYsM5R7RyyhaoNCfhJYh7goOSnwWKIUXDL2bpcsYCPkDG2RE8R/Rd2HxtqHcGA3cfZXPno5rRkw/5CUB/friQVPBvJcGaTgsVL/iXDrwjFBMVMFoTCSBzBfnilICsQOSJytxCP0yLgZ8rT0+WTTPiIlU9IypB6scSRIpxQBtS7GTeRiMMU/fTq4nZ66f7zcXbxx9XUnV7dzabXF7OrS/05PZf7I1Y7ZghzLG52nOdSBZ8pZuoDRuvIhS850CM/pCv50Zc0KdT4PNgo/ELwgKasNFTuF1PRtsqL0++SuWF0Ct2vRCzE/u3qr6aQs8HDdHt2hlCAUYduPVLRbfXkLdBkCwnV0+1ScD6yj4SHhvE/iTg3q9dqeCkCzC432+kwOZ+DqilfxVKx9Yi4jFwpXBQEboVHtRQwvSTq7GzPLyo4jDm84Jbfo6njlLaSvxsKfnh+D1lYcJNuCfPkJt9yGnNNwIeDP5ofh0CN1ApfI9dLNM8ZJXeYYV9WREC+RtWnP2kUUT6voC6Dphw0YpbhQExacaQsdnRk8Ic+k7hJelIjs5bMB2eyaRLiYWIZjspj07A9YhqOMUIksA3DtyqZ3ATTiVLWJPEmGX1YPkepGNke0qtTnIM3qtmwl4ySbQ0WJCiJ5LZx0Q80sydoloJWsz/7IP8rZZkNX26rc9fReq79KEgQvBHsa4N7OiBh4hGs9xXu5yH/+zwUMQ/qdqT21CjXNiu033L+PvTohESEeDeA7RWn5IEb2gvhIr7uwf1sYnoTPMQGmJ4NfueNJhPPRxYhzpmDLbPmfhsYrdjeheu9oLakTa5dDtgqnKRNbwd43xEAGz54MMDjHTAXZqv/ZXPvw+keF5i7ADWE+3B6s60Z3pzRABdz/WZ7I3Syye9jM56MJ/7IdBzfgVsLZDwZYg+ZQ2uEJs6ZPR7VMr4BZRdM2cLML7nLqFuoAtLhBl+zqdO6nL+lbCMspSpHh1dpDn1s+g7KglQqpfosWmoqItS+CP779WaddoehAKYX2r7K9T4o1IfV3haGJ+Si0S9A6E8wvhVa9ZkdrJzclaomkmT7rEdfqfBwPJoQu91iyKTNYjZgumGefHuxZ4YknbnW1mfsK/ikNW86G4NXSLgmk2rHsKOl6YsUs3dSrLcjxT66jSpysfMe+Rqw76iEpX3FMXVMxcSuIFXzvhQaTGgQRKNEy39JxIHmrTW5wEApg34ZAmoq+rGuXa0iTSilgn8tkKwDb1QzGNbyBur0ClVNCv3egHHgoNHI7uiHJ/UbcBugF/CefNk6OCuStiTbWbsO27e+Z2v1qkh2WxF71qVeT91enI47dWt5eunUxxeeXff3FhQnWlIe/gPVDuAcXh8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=8556aa29836d4354a340f929feaad3b2^sys_idNOT IN1156aa29836d4354a340f929feaad3ff"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notify Librarian">8556aa29836d4354a340f929feaad3b2</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:05</sys_created_on>
+        <sys_id>1156aa29836d4354a340f929feaad3ff</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <ui_id>1895e2ab-a1cb-4f73-9ede-ce2a9dfc2deb</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1156aa29836d4354a340f929feaad3ff"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=8556aa29836d4354a340f929feaad3b2"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=8556aa29836d4354a340f929feaad3b2"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=8556aa29836d4354a340f929feaad3b2^sys_idNOT IN2777b62d83ed4354a340f929feaad322,2b77b62d83ed4354a340f929feaad323,6b77b62d83ed4354a340f929feaad322,6f77b62d83ed4354a340f929feaad323,a377b62d83ed4354a340f929feaad324,ab77b62d83ed4354a340f929feaad321,af77b62d83ed4354a340f929feaad322,e377b62d83ed4354a340f929feaad323,ef77b62d83ed4354a340f929feaad321"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.request_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>2777b62d83ed4354a340f929feaad322</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>8e110915-a6a8-42bb-be7f-a704ed60dc53</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.issue_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>2b77b62d83ed4354a340f929feaad323</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>ff8af778-555b-49d2-987f-9bacce67da3e</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.book_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>6b77b62d83ed4354a340f929feaad322</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d93b5de5-31f7-482f-9d30-d7ca33c13e87</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.student_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>6f77b62d83ed4354a340f929feaad323</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9825d9bd-abb2-48a6-9cf7-eba32f74a3d8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.issue_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>a377b62d83ed4354a340f929feaad324</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>93a67ef9-803c-45fa-ba93-48a98d58bfdb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.request_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>ab77b62d83ed4354a340f929feaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>53f2f31f-bbf8-427a-bec0-3e631e6d7024</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.student_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>af77b62d83ed4354a340f929feaad322</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d807ad11-9d2e-4e14-ad2b-2869a5b017a8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.request_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>e377b62d83ed4354a340f929feaad323</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>e7c516de-c4ec-4cec-b04e-8739b1c0f521</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8556aa29836d4354a340f929feaad3b2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.book_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 07:59:03</sys_created_on>
+        <sys_id>ef77b62d83ed4354a340f929feaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>21f12148-54b4-4a1a-b27c-7da21c9f4198</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=8556aa29836d4354a340f929feaad3b2"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_8556aa29836d4354a340f929feaad3b2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:05</sys_created_on>
+        <sys_id>5956aa29836d4354a340f929feaad3e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Library Book Request" source="x_1877577_librar_0">ac12e2ed832d4354a340f929feaad31a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:44:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_8556aa29836d4354a340f929feaad3b2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:05</sys_created_on>
+        <sys_id>9956aa29836d4354a340f929feaad3db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Library Book Request" source="x_1877577_librar_0">ac12e2ed832d4354a340f929feaad31a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">ac12e2ed832d4354a340f929feaad31a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 06:44:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_8556aa29836d4354a340f929feaad3b2"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_8556aa29836d4354a340f929feaad3b2"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>bc2562a5836d4354a340f929feaad397</sys_id>
+        <latest_snapshot>8556aa29836d4354a340f929feaad3b2</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch6-01-16-2026_02-02-2026_1554.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=bc2562a5836d4354a340f929feaad397^sys_idNOT IN9956ea29836d4354a340f929feaad314"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"9956ea29836d4354a340f929feaad314","name":"plan","plan_signature":null}}</plan>
+        <plan_id>bc2562a5836d4354a340f929feaad397</plan_id>
+        <snapshot>18b77e2d83ed4354a340f929feaad398</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 06:44:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9956ea29836d4354a340f929feaad314</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 07:59:04</sys_updated_on>
+        <trigger display_value="">ef77b62d83ed4354a340f929feaad35b</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=bc2562a5836d4354a340f929feaad397"/>
+</record_update>
